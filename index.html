@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة اختبار مخفضات مفاصل الروبوتات | مشروع تخرج</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#22c55e; }
+  * { box-sizing:border-box; margin:0; padding:0; font-family:"Segoe UI", Tahoma, sans-serif; }
+  body { background:var(--bg); color:var(--text); line-height:1.8; padding:20px; }
+  .container { max-width:1000px; margin:auto; }
+  header { text-align:center; padding:40px 20px; border-bottom:1px solid #334155; }
+  h1 { font-size:1.8rem; color:var(--accent); margin-bottom:10px; }
+  .en { color:var(--muted); font-size:.95rem; direction:ltr; }
+  .badge { display:inline-block; background:#0ea5e922; color:var(--accent); border:1px solid var(--accent); padding:4px 12px; border-radius:999px; font-size:.9rem; margin-top:15px; }
+  section { margin:35px 0; }
+  h2 { color:var(--accent); margin-bottom:15px; border-right:4px solid var(--accent); padding-right:10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:15px; }
+  .card { background:var(--card); padding:18px; border-radius:12px; border:1px solid #334155; }
+  .card h3 { margin-bottom:8px; font-size:1.1rem; color:#fff; }
+  .status { font-size:.85rem; color:var(--ok); margin-top:10px; }
+  .pending { color:var(--muted); font-size:.9rem; margin-top:8px; }
+  ul { padding-right:20px; }
+  li { margin-bottom:8px; }
+  footer { text-align:center; color:var(--muted); font-size:.9rem; padding:30px 0; border-top:1px solid #334155; margin-top:40px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>تصميم وبناء منصة اختيار تجريبية لتقييم ومقارنة الأداء الديناميكي لمخفضات مفاصل الروبوتات الصناعية</h1>
+    <p class="en">Design and Experimental Evaluation of a Robotic Joint Reducer Testbed Using Embedded Sensing Systems</p>
+    <div class="badge">الحالة الحالية: مرحلة التصميم الميكانيكي والنمذجة</div>
+  </header>
+
+  <section>
+    <h2>فريق العمل والإشراف</h2>
+    <div class="grid">
+      <div class="card"><h3>المشرف</h3><p>د. عيسى الغنام</p></div>
+      <div class="card"><h3>فريق العمل (3 طلاب)</h3><p>• حسون مناف<br>• طارق زلف<br>• مايك بشارة</p></div>
+      <div class="card"><h3>الخطة الزمنية</h3><p>مشروع فصلي + تخرج 1 + تخرج 2 (3 فصول)</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>الأنظمة الخمسة المستهدفة</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Harmonic Drive</h3><p>المخفضات التوافقية</p><p class="status">✔ تصميم أولي قيد التعديل النهائي</p></div>
+      <div class="card"><h3>2. Cycloidal Drive</h3><p>المخفضات الدوبرية</p><p class="pending">قيد الدراسة والتصميم</p></div>
+      <div class="card"><h3>3. Planetary Gears</h3><p>المسننات الكوكبية</p><p class="pending">قيد الدراسة والتصميم</p></div>
+      <div class="card"><h3>4. Spur Gears</h3><p>المسننات الأسطوانية المستقيمة</p><p class="pending">قيد الدراسة والتصميم</p></div>
+      <div class="card"><h3>5. Timing Belts</h3><p>أحزمة التوقيت المسنة</p><p class="pending">قيد الدراسة والتصميم</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>أهداف المشروع</h2>
+    <ul>
+      <li><strong>التصميم الميكانيكي:</strong> قاعدة اختبار مرنة لتبديل الأنظمة الخمسة مع الحفاظ على نقطة الصفر ومحور الدوران نفسه.</li>
+      <li><strong>القياس الحركي والديناميكي:</strong> قياس العزم الفعلي المنقول، نسبة التخفيض الحقيقية، السرعة الزاوية والكفاءة الميكانيكية.</li>
+      <li><strong>تقييم دقة التموضع:</strong> قياس الخلوص الزاوي وفقد الدقة الحركية عند عكس اتجاه الدوران.</li>
+      <li><strong>مقارنة استراتيجية القياس:</strong> القياس المباشر عبر حساس عزم الدوران مقابل القياس غير المباشر عبر استشعار تيار المحرك.</li>
+      <li><strong>مصفوفة الاختيار الهندسي:</strong> منحنيات تربط العزم/الحجم، الكفاءة، التكلفة وسلاسة التشغيل لدعم قرار التصميم.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>التصميم الميكانيكي: مخفض Harmonic Drive</h2>
+    <div class="card" style="text-align:center; padding:40px 20px;">
+      <h3>النموذج الأولي قيد التعديل النهائي</h3>
+      <p class="pending">سيتم عرض التصميم النهائي الملوّن والمفصّل هنا فور الانتهاء منه في SolidWorks.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>مشروع تخرج هندسي — كلية الهندسة | تحديث مستمر</p>
+  </footer>
+
+</div>
+</body>
+</html>
